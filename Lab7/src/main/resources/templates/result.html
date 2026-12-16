@@ -1,0 +1,13 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://thymeleaf.org">
+<head> 
+    <title>Quiz Result</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body style="background-color: rgb(169, 105, 196);"></body>
+	<h1>Result</h1>
+    <p th:text="'Score: ' + ${finalScore} + ' / ' + ${totalQuestions}"></p>
+    <p th:text="'Percentage: ' + ${percentage} + '%'"></p>
+    <a href="/">Play Again</a>
+</body>
+</html>

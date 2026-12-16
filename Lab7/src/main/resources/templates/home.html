@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://thymeleaf.org">
+<head> 
+    <title>Quiz</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body style="background-color: rgb(169, 105, 196);"></body>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 text-center">
+                <div class="card-header bg-primary text-white py-3">
+                    <h4 class="mb-0">Quiz Server for 2102</h4>
+                </div>
+                <div class="card-body p-5">
+                    <h2 class="card-title mb-3">Welcome to Quiz!</h2>
+                    <p class="card-text text-muted mb-4">
+                        How much do you know about planets?
+                    </p>
+                    <div class="d-grid gap-2">
+                        <a th:href="@{/get_question}" class="btn btn-primary btn-lg">Start</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
