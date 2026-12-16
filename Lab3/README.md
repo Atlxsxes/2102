@@ -1,0 +1,1 @@
+I know these files run because I actually created a mvn but despite how many times I try to run it in terminal it claims I don't have maven downloaded when I do so it's just run via the Run in vs code for now.
